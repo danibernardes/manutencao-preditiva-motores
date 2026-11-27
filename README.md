@@ -63,7 +63,7 @@ manutencao-preditiva-motores/
 ### 1. Clonar e instalar dependências
 
 ```bash
-git clone https://github.com/SEU_USUARIO/manutencao-preditiva-motores.git
+git clone https://github.com/danibernardes/manutencao-preditiva-motores.git
 cd manutencao-preditiva-motores
 pip install -r requirements.txt
 ```
@@ -131,14 +131,14 @@ Nos ensaios de validação com **300 ciclos operacionais** (motor evoluindo do e
 
 ---
 
-## 👥 Equipe (4 a 6 Integrantes)
+## 👥 Equipe
 
-- **Integrante 1** — Simulador IoT e Mensageria MQTT
-- **Integrante 2** — Engenharia de Dados e Pré-processamento
-- **Integrante 3** — Modelagem de IA (Isolation Forest & RUL)
-- **Integrante 4** — Dashboard em Tempo Real (Streamlit)
-- **Integrante 5** — Relatório Técnico e Validação Experimental
-- **Integrante 6** — Pitch, Demonstração e Documentação
+- **Daniel Bernardes**
+- **Diego Medeiros**
+- **Fernando Gromowski**
+- **Matheus Decarli**
+
+**Disciplina:** Internet das Coisas e Aplicações de IA (Big Data)
 
 ---
 
